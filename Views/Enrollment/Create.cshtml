@@ -1,0 +1,9 @@
+﻿@model Enrollment
+
+<form asp-action="Create">
+
+    <select asp-for="StudentId" asp-items="ViewBag.StudentId"></select>
+    <select asp-for="SubjectId" asp-items="ViewBag.SubjectId"></select>
+
+    <button>Save</button>
+</form>

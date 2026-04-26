@@ -1,0 +1,9 @@
+﻿@model Subject
+
+<form asp-action="Create">
+    <input asp-for="Title" placeholder="Title" />
+
+    <select asp-for="InstructorId" asp-items="ViewBag.InstructorId"></select>
+
+    <button>Save</button>
+</form>

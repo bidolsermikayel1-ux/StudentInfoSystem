@@ -1,0 +1,11 @@
+﻿@model Subject
+
+<form asp-action="Edit">
+    <input type="hidden" asp-for="Id" />
+
+    <input asp-for="Title" />
+
+    <select asp-for="InstructorId" asp-items="ViewBag.InstructorId"></select>
+
+    <button>Update</button>
+</form>

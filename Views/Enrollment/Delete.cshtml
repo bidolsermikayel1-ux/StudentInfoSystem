@@ -1,0 +1,10 @@
+﻿@model Enrollment
+
+<h3>Delete?</h3>
+
+<p>@Model.Student?.Name - @Model.Subject?.Title</p>
+
+<form asp-action="Delete">
+    <input type="hidden" asp-for="Id" />
+    <button>Delete</button>
+</form>

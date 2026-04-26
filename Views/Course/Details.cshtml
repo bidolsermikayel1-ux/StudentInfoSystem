@@ -1,0 +1,8 @@
+﻿@model Course
+
+<h2>Course Details</h2>
+
+<p><strong>Name:</strong> @Model.Name</p>
+<p><strong>Department:</strong> @Model.Department?.Name</p>
+
+<a asp-action="Index">Back</a>

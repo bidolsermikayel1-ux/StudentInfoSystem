@@ -1,0 +1,12 @@
+﻿@model Student
+
+<form asp-action="Edit">
+    <input type="hidden" asp-for="Id" />
+
+    <input asp-for="Name" class="form-control" />
+    <input asp-for="Age" class="form-control" />
+
+    <select asp-for="CourseId" asp-items="ViewBag.CourseId"></select>
+
+    <button class="btn btn-primary">Update</button>
+</form>

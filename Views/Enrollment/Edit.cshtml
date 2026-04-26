@@ -1,0 +1,10 @@
+﻿@model Enrollment
+
+<form asp-action="Edit">
+    <input type="hidden" asp-for="Id" />
+
+    <select asp-for="StudentId" asp-items="ViewBag.StudentId"></select>
+    <select asp-for="SubjectId" asp-items="ViewBag.SubjectId"></select>
+
+    <button>Update</button>
+</form>

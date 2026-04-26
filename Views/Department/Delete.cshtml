@@ -1,0 +1,9 @@
+﻿@model Department
+
+<h3>Delete?</h3>
+<p>@Model.Name</p>
+
+<form asp-action="Delete">
+    <input type="hidden" asp-for="Id" />
+    <button>Delete</button>
+</form>
